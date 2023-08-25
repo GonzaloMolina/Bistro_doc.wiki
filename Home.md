@@ -16,7 +16,7 @@ Bistro ofrece una amplia gama de características, que incluyen:
 
 # Repositorio
 
-[Bistro APP](https://github.com/GonzaloMolina/Bistro_APP)
+[Bistro APP](https://github.com/GonzaloMolina/Bistro_BackEnd)
 
 # Tecnologías
 
