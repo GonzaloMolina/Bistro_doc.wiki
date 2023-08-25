@@ -30,7 +30,7 @@ Bistro ofrece una amplia gama de características, que incluyen:
 
 # Gestión
 
-Link Trello
+[Trello](https://trello.com/b/s7P2gfaI/bistro)
 
 
 
