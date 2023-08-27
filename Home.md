@@ -1,5 +1,7 @@
 # Bienvenido a Bistro
 
+![alt text](https://github.com/GonzaloMolina/Bistro_doc/blob/main/logo.jpg)
+
 Bistro es una innovadora aplicación de software diseñada para ayudar a las cadenas de restaurantes a simplificar la toma de pedidos y optimizar su gestión. Nuestra misión es mejorar la eficiencia operativa y brindar una experiencia excepcional a los clientes.
 
 ## ¿Qué hace Bistro?
