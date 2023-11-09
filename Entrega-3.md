@@ -1,3 +1,7 @@
+# Diagrama de casos de uso
+
+![funcionalidades(1)](https://github.com/GonzaloMolina/Bistro_doc/assets/37744612/578a8a72-dbb6-416e-8bfb-c1d17ec40500)
+
 ***
 # Detalles
 * ## Sin cambios
