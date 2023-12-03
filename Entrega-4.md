@@ -72,3 +72,10 @@
     * Dispara una request al backend para eliminar el consumible
     * Al finalizar el proceso de eliminacion se le envia al admin la version actualizada del menu
     * Al recibir la respuesta del backend la vista renderiza la version actualizada del menu
+
+
+
+# MER
+![TTIP-MER](https://github.com/GonzaloMolina/Bistro_doc/assets/37744612/73b3d2ea-90ef-4adc-b7c1-db509b5cb947)
+# DEMO
+https://drive.google.com/file/d/1h0XC5MXkeDHX0HAHPMBF1gsqcHjUpN4w/view?usp=sharing
